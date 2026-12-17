@@ -8,7 +8,7 @@
 
   const DATA = window.HYDROSCOPE_DATA;
   const SCHEMA_VERSION = 1;
-  const REPO_BLOB = "https://github.com/alejandro-serrano/ags-hydroscope/blob/master/";
+  const REPO_BLOB = "https://github.com/alejandro-serrano/ags-hydroscope-estudio/blob/master/";
   const COLOR = {
     eurosat: "#213E63", zeroShot: "#BB4B3E", head: "#4777B4", lastBlock: "#0D7F91",
     base: "#D5DCE6", dropBand: "#FAECEB", finetune: "#4777B4", test: "#D29D41", touching: "#BB4B3E",
@@ -111,7 +111,7 @@
       "Every number on this page is read from <code>docs/explorer/data.js</code>, written by " +
       "<code>scripts/make_explorer_data.py</code> from <code>experiments/results/*.json</code> " +
       "(it runs with <code>python scripts/make_results.py</code>). One seed per configuration. " +
-      `Code: <a href="https://github.com/alejandro-serrano/ags-hydroscope">github.com/alejandro-serrano/ags-hydroscope</a>.` +
+      `Code: <a href="https://github.com/alejandro-serrano/ags-hydroscope-estudio">github.com/alejandro-serrano/ags-hydroscope-estudio</a>.` +
       (IMG ? "<br>Image patches: <code>docs/explorer/images.js</code>, written by <code>scripts/make_explorer_images.py</code>. " +
         "EuroSAT patches: Helber et al. (MIT license). Aguascalientes patches contain modified Copernicus Sentinel data (2024)." : "") +
       (warnings.length ? `<br><strong>Warning:</strong> ${warnings.join(" ")}` : "");

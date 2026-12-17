@@ -31,7 +31,7 @@ ZIP_NAME = f"ags_labeled_{TAG}.zip"
 NOTES_NAME = "RELEASE_NOTES.md"
 CHECKSUMS_NAME = "SHA256SUMS.txt"
 N_CHECKPOINTS = 24  # 8 EuroSAT runs x (EuroSAT, ft-head, ft-last_block)
-REPO_URL = "https://github.com/alejandro-serrano/ags-hydroscope"
+REPO_URL = "https://github.com/alejandro-serrano/ags-hydroscope-estudio"
 
 # Git tags named in the release notes, with what each one marks.
 GIT_TAGS = {

@@ -16,7 +16,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = "alejandro-serrano/ags-hydroscope"
+REPO = "alejandro-serrano/ags-hydroscope-estudio"
 TAG = "v1.0"
 BASE_URL = f"https://github.com/{REPO}/releases/download/{TAG}"
 DOWNLOAD_DIR = ROOT / "dist" / TAG

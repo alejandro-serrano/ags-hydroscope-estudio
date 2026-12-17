@@ -1,5 +1,8 @@
 # Hydroscope Aguascalientes
 
+Este repositorio es el estudio de investigación. La aplicación Hydroscope Aguascalientes está en
+ags-hydroscope.
+
 **Final project of the Deep Learning module** · Master's in Artificial Intelligence and Data
 Science, Universidad Panamericana, Campus Aguascalientes.
 
@@ -18,7 +21,7 @@ or read the [walkthrough notebook](notebooks/hydroscope_walkthrough.ipynb), whic
 with its outputs. Both are optional companions to the paper; see
 [Explore the results interactively](#explore-the-results-interactively).
 
-[![CI](https://github.com/alejandro-serrano/ags-hydroscope/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
+[![CI](https://github.com/alejandro-serrano/ags-hydroscope-estudio/actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
 ---
 
@@ -88,7 +91,7 @@ simple functions and a plain PyTorch training loop.
 
 The trained models and the labeled Aguascalientes patches are too large for the repository.
 They are files of the release
-[v1.0](https://github.com/alejandro-serrano/ags-hydroscope/releases/tag/v1.0).
+[v1.0](https://github.com/alejandro-serrano/ags-hydroscope-estudio/releases/tag/v1.0).
 
 Every time you open a new terminal, activate the environment again with
 `conda activate hydroscope`.
@@ -124,7 +127,7 @@ python scripts/download_release.py
 ```
 
 You can also download them by hand from the
-[release page](https://github.com/alejandro-serrano/ags-hydroscope/releases/tag/v1.0): the
+[release page](https://github.com/alejandro-serrano/ags-hydroscope-estudio/releases/tag/v1.0): the
 `.pt` and `.yaml` files go in `checkpoints/`, and `ags_labeled_v1.0.zip` is unzipped in the
 repository folder.
 
@@ -271,7 +274,7 @@ To run it and use its menus:
 3. Choose **Run → Run All Cells**. It runs on a CPU in under a minute and downloads no model.
 
 Every section runs with only this repository except section 6 (spatial split), which needs
-`data/ags/labels.csv` from the [v1.0 release](https://github.com/alejandro-serrano/ags-hydroscope/releases/tag/v1.0).
+`data/ags/labels.csv` from the [v1.0 release](https://github.com/alejandro-serrano/ags-hydroscope-estudio/releases/tag/v1.0).
 Without it, that section prints a note and the rest still runs. To get it, download
 `ags_labeled_v1.0.zip` from the release page and unzip it in the repository folder, or run
 `python scripts/download_release.py` (it also downloads the 24 trained models).
@@ -365,7 +368,7 @@ Author: **[Manuel Alejandro Serrano Macias](https://mx.linkedin.com/in/alejandro
                   From {EuroSAT} to Semi-Arid {Aguascalientes}, {Mexico}},
   author       = {Serrano Macias, Manuel Alejandro},
   year         = {2026},
-  howpublished = {\url{https://github.com/alejandro-serrano/ags-hydroscope}},
+  howpublished = {\url{https://github.com/alejandro-serrano/ags-hydroscope-estudio}},
   note         = {Deep Learning course project, Universidad Panamericana}
 }
 ```
